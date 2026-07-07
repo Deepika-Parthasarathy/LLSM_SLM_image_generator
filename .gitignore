@@ -1,0 +1,11 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+Shi_et_al_Nat_Comm_SourceCode-main/
+*.egg-info
+
+# Virtual environments
+.venv
